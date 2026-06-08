@@ -1,0 +1,36 @@
+### Get all students
+GET http://localhost:8081/students
+
+###
+
+### Get student by ID
+GET http://localhost:8081/students/1
+
+###
+
+### Add student
+POST http://localhost:8081/students
+Content-Type: application/json
+
+{
+    "id": 4,
+    "name": "Ahmed",
+    "marks": 90
+}
+
+###
+
+### Update student
+PUT http://localhost:8081/students/2
+Content-Type: application/json
+
+{
+    "id": 2,
+    "name": "Ali Updated",
+    "marks": 95
+}
+
+###
+
+### Delete student
+DELETE http://localhost:8081/students/3
